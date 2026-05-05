@@ -1,0 +1,14 @@
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\bin\Debug\Project1-CS-412.exe.config
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\bin\Debug\Project1-CS-412.exe
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\bin\Debug\Project1-CS-412.pdb
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1-CS-412.csproj.AssemblyReference.cache
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1_CS_412.FeeCalculatorForm.resources
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1_CS_412.LoginForm.resources
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1_CS_412.MainForm.resources
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1_CS_412.Marks.resources
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1_CS_412.Properties.Resources.resources
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1_CS_412.Student.resources
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1-CS-412.csproj.GenerateResource.cache
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1-CS-412.csproj.CoreCompileInputs.cache
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1-CS-412.exe
+C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1-CS-412.pdb
