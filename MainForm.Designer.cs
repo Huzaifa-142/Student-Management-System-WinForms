@@ -30,19 +30,6 @@
         {
             this.components = new System.ComponentModel.Container();
             System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MainForm));
-            this.menuStrip1 = new System.Windows.Forms.MenuStrip();
-            this.fileToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.shortCutKeyToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.ctrlFToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.viewToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.shortToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.ctrlVToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.toolsToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.shortCutKeyToolStripMenuItem1 = new System.Windows.Forms.ToolStripMenuItem();
-            this.ctrlTToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.helpToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
-            this.shortCutKeyToolStripMenuItem2 = new System.Windows.Forms.ToolStripMenuItem();
-            this.ctrlHToolStripMenuItem = new System.Windows.Forms.ToolStripMenuItem();
             this.panel1 = new System.Windows.Forms.Panel();
             this.button7 = new System.Windows.Forms.Button();
             this.button6 = new System.Windows.Forms.Button();
@@ -51,121 +38,27 @@
             this.button3 = new System.Windows.Forms.Button();
             this.button2 = new System.Windows.Forms.Button();
             this.button1 = new System.Windows.Forms.Button();
-            this.statusStrip1 = new System.Windows.Forms.StatusStrip();
-            this.toolStripStatusLabeltime = new System.Windows.Forms.ToolStripStatusLabel();
-            this.toolStripStatusLabelusername = new System.Windows.Forms.ToolStripStatusLabel();
-            this.toolStripStatusLabeldate = new System.Windows.Forms.ToolStripStatusLabel();
-            this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.panel2 = new System.Windows.Forms.Panel();
-            this.menuStrip1.SuspendLayout();
+            this.tabPage1 = new System.Windows.Forms.TabPage();
+            this.tabControl1 = new System.Windows.Forms.TabControl();
+            this.label1 = new System.Windows.Forms.Label();
+            this.groupBox1 = new System.Windows.Forms.GroupBox();
+            this.monthCalendar1 = new System.Windows.Forms.MonthCalendar();
+            this.groupBox2 = new System.Windows.Forms.GroupBox();
+            this.richTextBox1 = new System.Windows.Forms.RichTextBox();
+            this.statusStrip1 = new System.Windows.Forms.StatusStrip();
+            this.toolStripStatusLabel1 = new System.Windows.Forms.ToolStripStatusLabel();
+            this.toolStripStatusLabel2 = new System.Windows.Forms.ToolStripStatusLabel();
+            this.toolStripStatusLabel3 = new System.Windows.Forms.ToolStripStatusLabel();
+            this.timer1 = new System.Windows.Forms.Timer(this.components);
             this.panel1.SuspendLayout();
+            this.panel2.SuspendLayout();
+            this.tabPage1.SuspendLayout();
+            this.tabControl1.SuspendLayout();
+            this.groupBox1.SuspendLayout();
+            this.groupBox2.SuspendLayout();
             this.statusStrip1.SuspendLayout();
             this.SuspendLayout();
-            // 
-            // menuStrip1
-            // 
-            this.menuStrip1.BackColor = System.Drawing.SystemColors.ControlLight;
-            this.menuStrip1.GripMargin = new System.Windows.Forms.Padding(2, 2, 0, 2);
-            this.menuStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
-            this.menuStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.fileToolStripMenuItem,
-            this.viewToolStripMenuItem,
-            this.toolsToolStripMenuItem,
-            this.helpToolStripMenuItem});
-            this.menuStrip1.Location = new System.Drawing.Point(0, 0);
-            this.menuStrip1.Name = "menuStrip1";
-            this.menuStrip1.Size = new System.Drawing.Size(1021, 38);
-            this.menuStrip1.TabIndex = 2;
-            this.menuStrip1.Text = "menuStrip1";
-            // 
-            // fileToolStripMenuItem
-            // 
-            this.fileToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.shortCutKeyToolStripMenuItem});
-            this.fileToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.fileToolStripMenuItem.Name = "fileToolStripMenuItem";
-            this.fileToolStripMenuItem.Size = new System.Drawing.Size(61, 34);
-            this.fileToolStripMenuItem.Text = "&File";
-            // 
-            // shortCutKeyToolStripMenuItem
-            // 
-            this.shortCutKeyToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.ctrlFToolStripMenuItem});
-            this.shortCutKeyToolStripMenuItem.Name = "shortCutKeyToolStripMenuItem";
-            this.shortCutKeyToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.N)));
-            this.shortCutKeyToolStripMenuItem.Size = new System.Drawing.Size(272, 36);
-            this.shortCutKeyToolStripMenuItem.Text = "New File";
-            // 
-            // ctrlFToolStripMenuItem
-            // 
-            this.ctrlFToolStripMenuItem.Name = "ctrlFToolStripMenuItem";
-            this.ctrlFToolStripMenuItem.Size = new System.Drawing.Size(178, 36);
-            this.ctrlFToolStripMenuItem.Text = "Ctrl+N";
-            // 
-            // viewToolStripMenuItem
-            // 
-            this.viewToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.shortToolStripMenuItem});
-            this.viewToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.viewToolStripMenuItem.Name = "viewToolStripMenuItem";
-            this.viewToolStripMenuItem.ShortcutKeys = ((System.Windows.Forms.Keys)((System.Windows.Forms.Keys.Control | System.Windows.Forms.Keys.V)));
-            this.viewToolStripMenuItem.Size = new System.Drawing.Size(74, 34);
-            this.viewToolStripMenuItem.Text = "&View";
-            // 
-            // shortToolStripMenuItem
-            // 
-            this.shortToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.ctrlVToolStripMenuItem});
-            this.shortToolStripMenuItem.Name = "shortToolStripMenuItem";
-            this.shortToolStripMenuItem.Size = new System.Drawing.Size(102, 34);
-            // 
-            // ctrlVToolStripMenuItem
-            // 
-            this.ctrlVToolStripMenuItem.Name = "ctrlVToolStripMenuItem";
-            this.ctrlVToolStripMenuItem.Size = new System.Drawing.Size(102, 34);
-            // 
-            // toolsToolStripMenuItem
-            // 
-            this.toolsToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.shortCutKeyToolStripMenuItem1});
-            this.toolsToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.toolsToolStripMenuItem.Name = "toolsToolStripMenuItem";
-            this.toolsToolStripMenuItem.Size = new System.Drawing.Size(77, 34);
-            this.toolsToolStripMenuItem.Text = "&Tools";
-            this.toolsToolStripMenuItem.Click += new System.EventHandler(this.toolsToolStripMenuItem_Click);
-            // 
-            // shortCutKeyToolStripMenuItem1
-            // 
-            this.shortCutKeyToolStripMenuItem1.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.ctrlTToolStripMenuItem});
-            this.shortCutKeyToolStripMenuItem1.Name = "shortCutKeyToolStripMenuItem1";
-            this.shortCutKeyToolStripMenuItem1.Size = new System.Drawing.Size(102, 34);
-            // 
-            // ctrlTToolStripMenuItem
-            // 
-            this.ctrlTToolStripMenuItem.Name = "ctrlTToolStripMenuItem";
-            this.ctrlTToolStripMenuItem.Size = new System.Drawing.Size(102, 34);
-            // 
-            // helpToolStripMenuItem
-            // 
-            this.helpToolStripMenuItem.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.shortCutKeyToolStripMenuItem2});
-            this.helpToolStripMenuItem.Font = new System.Drawing.Font("Segoe UI", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.helpToolStripMenuItem.Name = "helpToolStripMenuItem";
-            this.helpToolStripMenuItem.Size = new System.Drawing.Size(72, 34);
-            this.helpToolStripMenuItem.Text = "&Help";
-            // 
-            // shortCutKeyToolStripMenuItem2
-            // 
-            this.shortCutKeyToolStripMenuItem2.DropDownItems.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.ctrlHToolStripMenuItem});
-            this.shortCutKeyToolStripMenuItem2.Name = "shortCutKeyToolStripMenuItem2";
-            this.shortCutKeyToolStripMenuItem2.Size = new System.Drawing.Size(102, 34);
-            // 
-            // ctrlHToolStripMenuItem
-            // 
-            this.ctrlHToolStripMenuItem.Name = "ctrlHToolStripMenuItem";
-            this.ctrlHToolStripMenuItem.Size = new System.Drawing.Size(102, 34);
             // 
             // panel1
             // 
@@ -178,17 +71,20 @@
             this.panel1.Controls.Add(this.button2);
             this.panel1.Controls.Add(this.button1);
             this.panel1.Dock = System.Windows.Forms.DockStyle.Top;
-            this.panel1.Location = new System.Drawing.Point(0, 38);
+            this.panel1.Location = new System.Drawing.Point(0, 0);
+            this.panel1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.panel1.Name = "panel1";
-            this.panel1.Size = new System.Drawing.Size(1021, 100);
+            this.panel1.Size = new System.Drawing.Size(908, 80);
             this.panel1.TabIndex = 3;
             // 
             // button7
             // 
+            this.button7.ForeColor = System.Drawing.Color.Crimson;
             this.button7.Image = ((System.Drawing.Image)(resources.GetObject("button7.Image")));
-            this.button7.Location = new System.Drawing.Point(839, 3);
+            this.button7.Location = new System.Drawing.Point(653, 0);
+            this.button7.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.button7.Name = "button7";
-            this.button7.Size = new System.Drawing.Size(182, 97);
+            this.button7.Size = new System.Drawing.Size(255, 80);
             this.button7.TabIndex = 13;
             this.button7.Text = "Exit";
             this.button7.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
@@ -197,10 +93,12 @@
             // 
             // button6
             // 
+            this.button6.ForeColor = System.Drawing.Color.Crimson;
             this.button6.Image = ((System.Drawing.Image)(resources.GetObject("button6.Image")));
-            this.button6.Location = new System.Drawing.Point(635, 1);
+            this.button6.Location = new System.Drawing.Point(564, 1);
+            this.button6.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.button6.Name = "button6";
-            this.button6.Size = new System.Drawing.Size(101, 99);
+            this.button6.Size = new System.Drawing.Size(90, 79);
             this.button6.TabIndex = 12;
             this.button6.Text = "About";
             this.button6.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
@@ -208,21 +106,26 @@
             // 
             // button5
             // 
+            this.button5.ForeColor = System.Drawing.Color.Crimson;
             this.button5.Image = ((System.Drawing.Image)(resources.GetObject("button5.Image")));
-            this.button5.Location = new System.Drawing.Point(527, 0);
+            this.button5.Location = new System.Drawing.Point(468, 0);
+            this.button5.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.button5.Name = "button5";
-            this.button5.Size = new System.Drawing.Size(107, 99);
+            this.button5.Size = new System.Drawing.Size(95, 79);
             this.button5.TabIndex = 11;
             this.button5.Text = "Settings";
             this.button5.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             this.button5.UseVisualStyleBackColor = true;
+            this.button5.Click += new System.EventHandler(this.button5_Click);
             // 
             // button4
             // 
+            this.button4.ForeColor = System.Drawing.Color.Crimson;
             this.button4.Image = ((System.Drawing.Image)(resources.GetObject("button4.Image")));
-            this.button4.Location = new System.Drawing.Point(428, 0);
+            this.button4.Location = new System.Drawing.Point(380, 0);
+            this.button4.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.button4.Name = "button4";
-            this.button4.Size = new System.Drawing.Size(100, 99);
+            this.button4.Size = new System.Drawing.Size(89, 79);
             this.button4.TabIndex = 10;
             this.button4.Text = "NotePad";
             this.button4.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
@@ -230,10 +133,12 @@
             // 
             // button3
             // 
+            this.button3.ForeColor = System.Drawing.Color.Crimson;
             this.button3.Image = ((System.Drawing.Image)(resources.GetObject("button3.Image")));
-            this.button3.Location = new System.Drawing.Point(274, 0);
+            this.button3.Location = new System.Drawing.Point(244, 0);
+            this.button3.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.button3.Name = "button3";
-            this.button3.Size = new System.Drawing.Size(155, 99);
+            this.button3.Size = new System.Drawing.Size(138, 79);
             this.button3.TabIndex = 9;
             this.button3.Text = "Marks Calculator";
             this.button3.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
@@ -242,10 +147,12 @@
             // 
             // button2
             // 
+            this.button2.ForeColor = System.Drawing.Color.Crimson;
             this.button2.Image = ((System.Drawing.Image)(resources.GetObject("button2.Image")));
-            this.button2.Location = new System.Drawing.Point(122, 0);
+            this.button2.Location = new System.Drawing.Point(108, 0);
+            this.button2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.button2.Name = "button2";
-            this.button2.Size = new System.Drawing.Size(153, 99);
+            this.button2.Size = new System.Drawing.Size(136, 79);
             this.button2.TabIndex = 8;
             this.button2.Text = "Fee Calculator";
             this.button2.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
@@ -254,100 +161,166 @@
             // 
             // button1
             // 
+            this.button1.ForeColor = System.Drawing.Color.Crimson;
             this.button1.Image = ((System.Drawing.Image)(resources.GetObject("button1.Image")));
             this.button1.Location = new System.Drawing.Point(0, 0);
+            this.button1.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.button1.Name = "button1";
-            this.button1.Size = new System.Drawing.Size(124, 99);
+            this.button1.Size = new System.Drawing.Size(110, 79);
             this.button1.TabIndex = 7;
             this.button1.Text = "Student";
             this.button1.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageAboveText;
             this.button1.UseVisualStyleBackColor = true;
             this.button1.Click += new System.EventHandler(this.button1_Click);
             // 
+            // panel2
+            // 
+            this.panel2.Controls.Add(this.tabControl1);
+            this.panel2.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.panel2.Location = new System.Drawing.Point(0, 80);
+            this.panel2.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
+            this.panel2.Name = "panel2";
+            this.panel2.Size = new System.Drawing.Size(908, 530);
+            this.panel2.TabIndex = 6;
+            this.panel2.Paint += new System.Windows.Forms.PaintEventHandler(this.panel2_Paint);
+            // 
+            // tabPage1
+            // 
+            this.tabPage1.Controls.Add(this.statusStrip1);
+            this.tabPage1.Controls.Add(this.groupBox2);
+            this.tabPage1.Controls.Add(this.groupBox1);
+            this.tabPage1.Controls.Add(this.label1);
+            this.tabPage1.Location = new System.Drawing.Point(4, 25);
+            this.tabPage1.Name = "tabPage1";
+            this.tabPage1.Padding = new System.Windows.Forms.Padding(3);
+            this.tabPage1.Size = new System.Drawing.Size(900, 501);
+            this.tabPage1.TabIndex = 0;
+            this.tabPage1.Text = "Welcome";
+            this.tabPage1.UseVisualStyleBackColor = true;
+            // 
+            // tabControl1
+            // 
+            this.tabControl1.Controls.Add(this.tabPage1);
+            this.tabControl1.Dock = System.Windows.Forms.DockStyle.Fill;
+            this.tabControl1.Location = new System.Drawing.Point(0, 0);
+            this.tabControl1.Name = "tabControl1";
+            this.tabControl1.SelectedIndex = 0;
+            this.tabControl1.Size = new System.Drawing.Size(908, 530);
+            this.tabControl1.TabIndex = 0;
+            // 
+            // label1
+            // 
+            this.label1.AutoSize = true;
+            this.label1.Font = new System.Drawing.Font("Verdana", 13.8F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.label1.Location = new System.Drawing.Point(164, 17);
+            this.label1.Name = "label1";
+            this.label1.Size = new System.Drawing.Size(545, 28);
+            this.label1.TabIndex = 0;
+            this.label1.Text = "Welcome to Student Management System";
+            // 
+            // groupBox1
+            // 
+            this.groupBox1.Controls.Add(this.monthCalendar1);
+            this.groupBox1.Font = new System.Drawing.Font("Verdana", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox1.ForeColor = System.Drawing.Color.CornflowerBlue;
+            this.groupBox1.Location = new System.Drawing.Point(39, 62);
+            this.groupBox1.Name = "groupBox1";
+            this.groupBox1.Size = new System.Drawing.Size(300, 247);
+            this.groupBox1.TabIndex = 1;
+            this.groupBox1.TabStop = false;
+            this.groupBox1.Text = "Select Date";
+            // 
+            // monthCalendar1
+            // 
+            this.monthCalendar1.Location = new System.Drawing.Point(21, 22);
+            this.monthCalendar1.Name = "monthCalendar1";
+            this.monthCalendar1.TabIndex = 0;
+            // 
+            // groupBox2
+            // 
+            this.groupBox2.BackColor = System.Drawing.Color.White;
+            this.groupBox2.Controls.Add(this.richTextBox1);
+            this.groupBox2.Font = new System.Drawing.Font("Verdana", 10.2F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
+            this.groupBox2.ForeColor = System.Drawing.Color.CornflowerBlue;
+            this.groupBox2.Location = new System.Drawing.Point(423, 62);
+            this.groupBox2.Name = "groupBox2";
+            this.groupBox2.Size = new System.Drawing.Size(341, 247);
+            this.groupBox2.TabIndex = 2;
+            this.groupBox2.TabStop = false;
+            this.groupBox2.Text = "Quick Notes";
+            // 
+            // richTextBox1
+            // 
+            this.richTextBox1.Location = new System.Drawing.Point(19, 22);
+            this.richTextBox1.Name = "richTextBox1";
+            this.richTextBox1.Size = new System.Drawing.Size(301, 207);
+            this.richTextBox1.TabIndex = 0;
+            this.richTextBox1.Text = "This is a rich text box.\nYou can write anything here.\n";
+            // 
             // statusStrip1
             // 
-            this.statusStrip1.ImageScalingSize = new System.Drawing.Size(24, 24);
+            this.statusStrip1.ImageScalingSize = new System.Drawing.Size(20, 20);
             this.statusStrip1.Items.AddRange(new System.Windows.Forms.ToolStripItem[] {
-            this.toolStripStatusLabeltime,
-            this.toolStripStatusLabelusername,
-            this.toolStripStatusLabeldate});
-            this.statusStrip1.Location = new System.Drawing.Point(0, 730);
+            this.toolStripStatusLabel2,
+            this.toolStripStatusLabel3,
+            this.toolStripStatusLabel1});
+            this.statusStrip1.Location = new System.Drawing.Point(3, 472);
             this.statusStrip1.Name = "statusStrip1";
-            this.statusStrip1.Size = new System.Drawing.Size(1021, 32);
-            this.statusStrip1.TabIndex = 5;
+            this.statusStrip1.Size = new System.Drawing.Size(894, 26);
+            this.statusStrip1.TabIndex = 3;
+            this.statusStrip1.Text = "statusStrip1";
             // 
-            // toolStripStatusLabeltime
+            // toolStripStatusLabel1
             // 
-            this.toolStripStatusLabeltime.Name = "toolStripStatusLabeltime";
-            this.toolStripStatusLabeltime.Size = new System.Drawing.Size(50, 25);
-            this.toolStripStatusLabeltime.Text = "Time";
-            this.toolStripStatusLabeltime.Click += new System.EventHandler(this.toolStripStatusLabeltime_Click);
+            this.toolStripStatusLabel1.Name = "toolStripStatusLabel1";
+            this.toolStripStatusLabel1.Size = new System.Drawing.Size(42, 20);
+            this.toolStripStatusLabel1.Text = "Time";
             // 
-            // toolStripStatusLabelusername
+            // toolStripStatusLabel2
             // 
-            this.toolStripStatusLabelusername.Name = "toolStripStatusLabelusername";
-            this.toolStripStatusLabelusername.Size = new System.Drawing.Size(149, 25);
-            this.toolStripStatusLabelusername.Text = "user name: ahsan";
+            this.toolStripStatusLabel2.Name = "toolStripStatusLabel2";
+            this.toolStripStatusLabel2.Size = new System.Drawing.Size(140, 20);
+            this.toolStripStatusLabel2.Text = "User Name: Huzaifa";
             // 
-            // toolStripStatusLabeldate
+            // toolStripStatusLabel3
             // 
-            this.toolStripStatusLabeldate.Name = "toolStripStatusLabeldate";
-            this.toolStripStatusLabeldate.Size = new System.Drawing.Size(49, 25);
-            this.toolStripStatusLabeldate.Text = "Date";
+            this.toolStripStatusLabel3.Name = "toolStripStatusLabel3";
+            this.toolStripStatusLabel3.Size = new System.Drawing.Size(41, 20);
+            this.toolStripStatusLabel3.Text = "Date";
             // 
             // timer1
             // 
             this.timer1.Enabled = true;
             this.timer1.Interval = 1000;
-            this.timer1.Tick += new System.EventHandler(this.timer1_Tick);
-            // 
-            // panel2
-            // 
-            this.panel2.Dock = System.Windows.Forms.DockStyle.Fill;
-            this.panel2.Location = new System.Drawing.Point(0, 138);
-            this.panel2.Name = "panel2";
-            this.panel2.Size = new System.Drawing.Size(1021, 592);
-            this.panel2.TabIndex = 6;
+            this.timer1.Tick += new System.EventHandler(this.timer1_Tick_1);
             // 
             // MainForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(9F, 20F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(8F, 16F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.BackgroundImage = ((System.Drawing.Image)(resources.GetObject("$this.BackgroundImage")));
             this.BackgroundImageLayout = System.Windows.Forms.ImageLayout.Stretch;
-            this.ClientSize = new System.Drawing.Size(1021, 762);
+            this.ClientSize = new System.Drawing.Size(908, 610);
             this.Controls.Add(this.panel2);
-            this.Controls.Add(this.statusStrip1);
             this.Controls.Add(this.panel1);
-            this.Controls.Add(this.menuStrip1);
-            this.MainMenuStrip = this.menuStrip1;
+            this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "MainForm";
             this.Text = "MainForm";
             this.Load += new System.EventHandler(this.MainForm_Load);
-            this.menuStrip1.ResumeLayout(false);
-            this.menuStrip1.PerformLayout();
             this.panel1.ResumeLayout(false);
+            this.panel2.ResumeLayout(false);
+            this.tabPage1.ResumeLayout(false);
+            this.tabPage1.PerformLayout();
+            this.tabControl1.ResumeLayout(false);
+            this.groupBox1.ResumeLayout(false);
+            this.groupBox2.ResumeLayout(false);
             this.statusStrip1.ResumeLayout(false);
             this.statusStrip1.PerformLayout();
             this.ResumeLayout(false);
-            this.PerformLayout();
 
         }
 
         #endregion
-        private System.Windows.Forms.MenuStrip menuStrip1;
-        private System.Windows.Forms.ToolStripMenuItem fileToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem viewToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem toolsToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem helpToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem shortCutKeyToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem ctrlFToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem shortToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem ctrlVToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem shortCutKeyToolStripMenuItem1;
-        private System.Windows.Forms.ToolStripMenuItem ctrlTToolStripMenuItem;
-        private System.Windows.Forms.ToolStripMenuItem shortCutKeyToolStripMenuItem2;
-        private System.Windows.Forms.ToolStripMenuItem ctrlHToolStripMenuItem;
         private System.Windows.Forms.Panel panel1;
         private System.Windows.Forms.Button button7;
         private System.Windows.Forms.Button button6;
@@ -356,11 +329,18 @@
         private System.Windows.Forms.Button button3;
         private System.Windows.Forms.Button button2;
         private System.Windows.Forms.Button button1;
-        private System.Windows.Forms.StatusStrip statusStrip1;
-        private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabeltime;
-        private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabelusername;
-        private System.Windows.Forms.Timer timer1;
-        private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabeldate;
         private System.Windows.Forms.Panel panel2;
+        private System.Windows.Forms.TabControl tabControl1;
+        private System.Windows.Forms.TabPage tabPage1;
+        private System.Windows.Forms.Label label1;
+        private System.Windows.Forms.GroupBox groupBox1;
+        private System.Windows.Forms.GroupBox groupBox2;
+        private System.Windows.Forms.RichTextBox richTextBox1;
+        private System.Windows.Forms.MonthCalendar monthCalendar1;
+        private System.Windows.Forms.StatusStrip statusStrip1;
+        private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel1;
+        private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel2;
+        private System.Windows.Forms.ToolStripStatusLabel toolStripStatusLabel3;
+        private System.Windows.Forms.Timer timer1;
     }
 }

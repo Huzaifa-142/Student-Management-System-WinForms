@@ -98,7 +98,7 @@
             this.dt.Location = new System.Drawing.Point(263, 226);
             this.dt.Margin = new System.Windows.Forms.Padding(4);
             this.dt.Name = "dt";
-            this.dt.Size = new System.Drawing.Size(182, 30);
+            this.dt.Size = new System.Drawing.Size(182, 26);
             this.dt.TabIndex = 7;
             // 
             // comboBox2
@@ -116,9 +116,9 @@
             this.comboBox2.Location = new System.Drawing.Point(263, 164);
             this.comboBox2.Margin = new System.Windows.Forms.Padding(4);
             this.comboBox2.Name = "comboBox2";
-            this.comboBox2.Size = new System.Drawing.Size(182, 33);
+            this.comboBox2.Size = new System.Drawing.Size(182, 28);
             this.comboBox2.TabIndex = 6;
-            this.comboBox2.Text = "<..SELECT_SEMESTER..>";
+            this.comboBox2.Text = "select semester";
             // 
             // comboBox1
             // 
@@ -133,26 +133,26 @@
             this.comboBox1.Location = new System.Drawing.Point(263, 102);
             this.comboBox1.Margin = new System.Windows.Forms.Padding(4);
             this.comboBox1.Name = "comboBox1";
-            this.comboBox1.Size = new System.Drawing.Size(182, 33);
+            this.comboBox1.Size = new System.Drawing.Size(182, 28);
             this.comboBox1.TabIndex = 5;
-            this.comboBox1.Text = "<..SELECT_DEGREE...>";
+            this.comboBox1.Text = "select degree";
             // 
             // txtname
             // 
             this.txtname.Location = new System.Drawing.Point(263, 44);
             this.txtname.Margin = new System.Windows.Forms.Padding(4);
             this.txtname.Name = "txtname";
-            this.txtname.Size = new System.Drawing.Size(182, 30);
+            this.txtname.Size = new System.Drawing.Size(182, 26);
             this.txtname.TabIndex = 4;
             // 
             // lbldate
             // 
             this.lbldate.AutoSize = true;
             this.lbldate.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.lbldate.Location = new System.Drawing.Point(35, 235);
+            this.lbldate.Location = new System.Drawing.Point(101, 226);
             this.lbldate.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbldate.Name = "lbldate";
-            this.lbldate.Size = new System.Drawing.Size(70, 25);
+            this.lbldate.Size = new System.Drawing.Size(61, 20);
             this.lbldate.TabIndex = 3;
             this.lbldate.Text = "Date :";
             // 
@@ -160,10 +160,10 @@
             // 
             this.lblsamester.AutoSize = true;
             this.lblsamester.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.lblsamester.Location = new System.Drawing.Point(35, 174);
+            this.lblsamester.Location = new System.Drawing.Point(93, 164);
             this.lblsamester.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblsamester.Name = "lblsamester";
-            this.lblsamester.Size = new System.Drawing.Size(117, 25);
+            this.lblsamester.Size = new System.Drawing.Size(101, 20);
             this.lblsamester.TabIndex = 2;
             this.lblsamester.Text = "Semester :";
             // 
@@ -171,10 +171,10 @@
             // 
             this.lblclass.AutoSize = true;
             this.lblclass.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.lblclass.Location = new System.Drawing.Point(35, 106);
+            this.lblclass.Location = new System.Drawing.Point(93, 110);
             this.lblclass.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblclass.Name = "lblclass";
-            this.lblclass.Size = new System.Drawing.Size(80, 25);
+            this.lblclass.Size = new System.Drawing.Size(69, 20);
             this.lblclass.TabIndex = 1;
             this.lblclass.Text = "Class :";
             // 
@@ -182,10 +182,10 @@
             // 
             this.lblname.AutoSize = true;
             this.lblname.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.lblname.Location = new System.Drawing.Point(35, 44);
+            this.lblname.Location = new System.Drawing.Point(93, 50);
             this.lblname.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblname.Name = "lblname";
-            this.lblname.Size = new System.Drawing.Size(162, 25);
+            this.lblname.Size = new System.Drawing.Size(139, 20);
             this.lblname.TabIndex = 0;
             this.lblname.Text = "Student Name :";
             // 
@@ -216,7 +216,7 @@
             this.txtother.Location = new System.Drawing.Point(263, 263);
             this.txtother.Margin = new System.Windows.Forms.Padding(4);
             this.txtother.Name = "txtother";
-            this.txtother.Size = new System.Drawing.Size(182, 30);
+            this.txtother.Size = new System.Drawing.Size(182, 26);
             this.txtother.TabIndex = 12;
             // 
             // txttransport
@@ -224,7 +224,7 @@
             this.txttransport.Location = new System.Drawing.Point(263, 200);
             this.txttransport.Margin = new System.Windows.Forms.Padding(4);
             this.txttransport.Name = "txttransport";
-            this.txttransport.Size = new System.Drawing.Size(182, 30);
+            this.txttransport.Size = new System.Drawing.Size(182, 26);
             this.txttransport.TabIndex = 11;
             // 
             // txtlibrary
@@ -232,7 +232,7 @@
             this.txtlibrary.Location = new System.Drawing.Point(263, 146);
             this.txtlibrary.Margin = new System.Windows.Forms.Padding(4);
             this.txtlibrary.Name = "txtlibrary";
-            this.txtlibrary.Size = new System.Drawing.Size(182, 30);
+            this.txtlibrary.Size = new System.Drawing.Size(182, 26);
             this.txtlibrary.TabIndex = 10;
             // 
             // txtlab
@@ -240,7 +240,7 @@
             this.txtlab.Location = new System.Drawing.Point(263, 97);
             this.txtlab.Margin = new System.Windows.Forms.Padding(4);
             this.txtlab.Name = "txtlab";
-            this.txtlab.Size = new System.Drawing.Size(182, 30);
+            this.txtlab.Size = new System.Drawing.Size(182, 26);
             this.txtlab.TabIndex = 9;
             // 
             // txttuition
@@ -248,7 +248,7 @@
             this.txttuition.Location = new System.Drawing.Point(263, 49);
             this.txttuition.Margin = new System.Windows.Forms.Padding(4);
             this.txttuition.Name = "txttuition";
-            this.txttuition.Size = new System.Drawing.Size(182, 30);
+            this.txttuition.Size = new System.Drawing.Size(182, 26);
             this.txttuition.TabIndex = 8;
             // 
             // lblother
@@ -258,7 +258,7 @@
             this.lblother.Location = new System.Drawing.Point(34, 268);
             this.lblother.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblother.Name = "lblother";
-            this.lblother.Size = new System.Drawing.Size(167, 25);
+            this.lblother.Size = new System.Drawing.Size(144, 20);
             this.lblother.TabIndex = 8;
             this.lblother.Text = "Other Charges :";
             // 
@@ -269,7 +269,7 @@
             this.lbltransport.Location = new System.Drawing.Point(34, 205);
             this.lbltransport.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbltransport.Name = "lbltransport";
-            this.lbltransport.Size = new System.Drawing.Size(161, 25);
+            this.lbltransport.Size = new System.Drawing.Size(139, 20);
             this.lbltransport.TabIndex = 7;
             this.lbltransport.Text = "Transport Fee :";
             // 
@@ -280,7 +280,7 @@
             this.lbllibrary.Location = new System.Drawing.Point(34, 151);
             this.lbllibrary.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbllibrary.Name = "lbllibrary";
-            this.lbllibrary.Size = new System.Drawing.Size(134, 25);
+            this.lbllibrary.Size = new System.Drawing.Size(117, 20);
             this.lbllibrary.TabIndex = 6;
             this.lbllibrary.Text = "Library Fee :";
             // 
@@ -291,7 +291,7 @@
             this.lbllabfee.Location = new System.Drawing.Point(34, 97);
             this.lbllabfee.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbllabfee.Name = "lbllabfee";
-            this.lbllabfee.Size = new System.Drawing.Size(110, 25);
+            this.lbllabfee.Size = new System.Drawing.Size(95, 20);
             this.lbllabfee.TabIndex = 5;
             this.lbllabfee.Text = " Lab Fee :";
             // 
@@ -302,7 +302,7 @@
             this.lbltuition.Location = new System.Drawing.Point(34, 49);
             this.lbltuition.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbltuition.Name = "lbltuition";
-            this.lbltuition.Size = new System.Drawing.Size(134, 25);
+            this.lbltuition.Size = new System.Drawing.Size(115, 20);
             this.lbltuition.TabIndex = 4;
             this.lbltuition.Text = "Tuition Fee :";
             // 
@@ -337,8 +337,9 @@
             // 
             // button3
             // 
+            this.button3.ForeColor = System.Drawing.Color.Brown;
             this.button3.Image = ((System.Drawing.Image)(resources.GetObject("button3.Image")));
-            this.button3.Location = new System.Drawing.Point(436, 500);
+            this.button3.Location = new System.Drawing.Point(230, 500);
             this.button3.Name = "button3";
             this.button3.Size = new System.Drawing.Size(139, 53);
             this.button3.TabIndex = 20;
@@ -349,8 +350,9 @@
             // 
             // btnclear
             // 
+            this.btnclear.ForeColor = System.Drawing.Color.Brown;
             this.btnclear.Image = ((System.Drawing.Image)(resources.GetObject("btnclear.Image")));
-            this.btnclear.Location = new System.Drawing.Point(219, 500);
+            this.btnclear.Location = new System.Drawing.Point(96, 433);
             this.btnclear.Name = "btnclear";
             this.btnclear.Size = new System.Drawing.Size(200, 53);
             this.btnclear.TabIndex = 19;
@@ -361,8 +363,9 @@
             // 
             // btncalculate
             // 
+            this.btncalculate.ForeColor = System.Drawing.Color.Brown;
             this.btncalculate.Image = ((System.Drawing.Image)(resources.GetObject("btncalculate.Image")));
-            this.btncalculate.Location = new System.Drawing.Point(30, 500);
+            this.btncalculate.Location = new System.Drawing.Point(312, 433);
             this.btncalculate.Name = "btncalculate";
             this.btncalculate.Size = new System.Drawing.Size(170, 53);
             this.btncalculate.TabIndex = 18;
@@ -376,10 +379,10 @@
             this.txttaxamount.BackColor = System.Drawing.Color.LightGray;
             this.txttaxamount.Enabled = false;
             this.txttaxamount.ForeColor = System.Drawing.Color.GreenYellow;
-            this.txttaxamount.Location = new System.Drawing.Point(461, 262);
+            this.txttaxamount.Location = new System.Drawing.Point(260, 294);
             this.txttaxamount.Margin = new System.Windows.Forms.Padding(4);
             this.txttaxamount.Name = "txttaxamount";
-            this.txttaxamount.Size = new System.Drawing.Size(119, 30);
+            this.txttaxamount.Size = new System.Drawing.Size(119, 26);
             this.txttaxamount.TabIndex = 17;
             // 
             // txtdiscountamount
@@ -387,34 +390,34 @@
             this.txtdiscountamount.BackColor = System.Drawing.Color.LightGray;
             this.txtdiscountamount.Enabled = false;
             this.txtdiscountamount.ForeColor = System.Drawing.Color.GreenYellow;
-            this.txtdiscountamount.Location = new System.Drawing.Point(461, 139);
+            this.txtdiscountamount.Location = new System.Drawing.Point(260, 139);
             this.txtdiscountamount.Margin = new System.Windows.Forms.Padding(4);
             this.txtdiscountamount.Name = "txtdiscountamount";
-            this.txtdiscountamount.Size = new System.Drawing.Size(119, 30);
+            this.txtdiscountamount.Size = new System.Drawing.Size(119, 26);
             this.txtdiscountamount.TabIndex = 16;
             // 
             // txtgrandtotal
             // 
-            this.txtgrandtotal.Location = new System.Drawing.Point(260, 360);
+            this.txtgrandtotal.Location = new System.Drawing.Point(338, 391);
             this.txtgrandtotal.Margin = new System.Windows.Forms.Padding(4);
             this.txtgrandtotal.Name = "txtgrandtotal";
-            this.txtgrandtotal.Size = new System.Drawing.Size(123, 30);
+            this.txtgrandtotal.Size = new System.Drawing.Size(123, 26);
             this.txtgrandtotal.TabIndex = 15;
             // 
             // txttax
             // 
-            this.txttax.Location = new System.Drawing.Point(260, 221);
+            this.txttax.Location = new System.Drawing.Point(260, 254);
             this.txttax.Margin = new System.Windows.Forms.Padding(4);
             this.txttax.Name = "txttax";
-            this.txttax.Size = new System.Drawing.Size(123, 30);
+            this.txttax.Size = new System.Drawing.Size(123, 26);
             this.txttax.TabIndex = 14;
             // 
             // txtdiscount
             // 
-            this.txtdiscount.Location = new System.Drawing.Point(260, 107);
+            this.txtdiscount.Location = new System.Drawing.Point(260, 84);
             this.txtdiscount.Margin = new System.Windows.Forms.Padding(4);
             this.txtdiscount.Name = "txtdiscount";
-            this.txtdiscount.Size = new System.Drawing.Size(123, 30);
+            this.txtdiscount.Size = new System.Drawing.Size(123, 26);
             this.txtdiscount.TabIndex = 13;
             // 
             // lblgrandtotal
@@ -422,10 +425,10 @@
             this.lblgrandtotal.AutoSize = true;
             this.lblgrandtotal.Font = new System.Drawing.Font("Microsoft Sans Serif", 16F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
             this.lblgrandtotal.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.lblgrandtotal.Location = new System.Drawing.Point(23, 353);
+            this.lblgrandtotal.Location = new System.Drawing.Point(8, 384);
             this.lblgrandtotal.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblgrandtotal.Name = "lblgrandtotal";
-            this.lblgrandtotal.Size = new System.Drawing.Size(219, 37);
+            this.lblgrandtotal.Size = new System.Drawing.Size(185, 31);
             this.lblgrandtotal.TabIndex = 12;
             this.lblgrandtotal.Text = "Grand Total :";
             // 
@@ -434,10 +437,10 @@
             this.txttotalafterdiscount.BackColor = System.Drawing.Color.LightGray;
             this.txttotalafterdiscount.Enabled = false;
             this.txttotalafterdiscount.ForeColor = System.Drawing.Color.Black;
-            this.txttotalafterdiscount.Location = new System.Drawing.Point(260, 171);
+            this.txttotalafterdiscount.Location = new System.Drawing.Point(260, 186);
             this.txttotalafterdiscount.Margin = new System.Windows.Forms.Padding(4);
             this.txttotalafterdiscount.Name = "txttotalafterdiscount";
-            this.txttotalafterdiscount.Size = new System.Drawing.Size(123, 30);
+            this.txttotalafterdiscount.Size = new System.Drawing.Size(123, 26);
             this.txttotalafterdiscount.TabIndex = 11;
             // 
             // txtsubtotal
@@ -447,17 +450,17 @@
             this.txtsubtotal.Location = new System.Drawing.Point(260, 39);
             this.txtsubtotal.Margin = new System.Windows.Forms.Padding(4);
             this.txtsubtotal.Name = "txtsubtotal";
-            this.txtsubtotal.Size = new System.Drawing.Size(123, 30);
+            this.txtsubtotal.Size = new System.Drawing.Size(123, 26);
             this.txtsubtotal.TabIndex = 10;
             // 
             // label6
             // 
             this.label6.AutoSize = true;
             this.label6.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label6.Location = new System.Drawing.Point(391, 224);
+            this.label6.Location = new System.Drawing.Point(25, 300);
             this.label6.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label6.Name = "label6";
-            this.label6.Size = new System.Drawing.Size(142, 25);
+            this.label6.Size = new System.Drawing.Size(120, 20);
             this.label6.TabIndex = 9;
             this.label6.Text = "Tax Amount :";
             this.label6.Click += new System.EventHandler(this.label6_Click);
@@ -466,10 +469,10 @@
             // 
             this.lbldiscountamount.AutoSize = true;
             this.lbldiscountamount.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.lbldiscountamount.Location = new System.Drawing.Point(391, 110);
+            this.lbldiscountamount.Location = new System.Drawing.Point(25, 145);
             this.lbldiscountamount.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbldiscountamount.Name = "lbldiscountamount";
-            this.lbldiscountamount.Size = new System.Drawing.Size(189, 25);
+            this.lbldiscountamount.Size = new System.Drawing.Size(165, 20);
             this.lbldiscountamount.TabIndex = 8;
             this.lbldiscountamount.Text = "Discount Amount :";
             // 
@@ -477,10 +480,10 @@
             // 
             this.label4.AutoSize = true;
             this.label4.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.label4.Location = new System.Drawing.Point(25, 226);
+            this.label4.Location = new System.Drawing.Point(25, 260);
             this.label4.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label4.Name = "label4";
-            this.label4.Size = new System.Drawing.Size(97, 25);
+            this.label4.Size = new System.Drawing.Size(81, 20);
             this.label4.TabIndex = 7;
             this.label4.Text = "Tax(%) :";
             // 
@@ -488,10 +491,10 @@
             // 
             this.lblafterdiscount.AutoSize = true;
             this.lblafterdiscount.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.lblafterdiscount.Location = new System.Drawing.Point(25, 174);
+            this.lblafterdiscount.Location = new System.Drawing.Point(25, 189);
             this.lblafterdiscount.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblafterdiscount.Name = "lblafterdiscount";
-            this.lblafterdiscount.Size = new System.Drawing.Size(216, 25);
+            this.lblafterdiscount.Size = new System.Drawing.Size(191, 20);
             this.lblafterdiscount.TabIndex = 6;
             this.lblafterdiscount.Text = "Total After Discount :";
             // 
@@ -499,10 +502,10 @@
             // 
             this.lbldiscount.AutoSize = true;
             this.lbldiscount.ForeColor = System.Drawing.SystemColors.ActiveCaptionText;
-            this.lbldiscount.Location = new System.Drawing.Point(25, 110);
+            this.lbldiscount.Location = new System.Drawing.Point(25, 90);
             this.lbldiscount.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lbldiscount.Name = "lbldiscount";
-            this.lbldiscount.Size = new System.Drawing.Size(138, 25);
+            this.lbldiscount.Size = new System.Drawing.Size(120, 20);
             this.lbldiscount.TabIndex = 5;
             this.lbldiscount.Text = "Discount(%):";
             // 
@@ -513,13 +516,13 @@
             this.lblsubtotal.Location = new System.Drawing.Point(25, 44);
             this.lblsubtotal.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblsubtotal.Name = "lblsubtotal";
-            this.lblsubtotal.Size = new System.Drawing.Size(119, 25);
+            this.lblsubtotal.Size = new System.Drawing.Size(101, 20);
             this.lblsubtotal.TabIndex = 4;
             this.lblsubtotal.Text = "Sub Total :";
             // 
             // FeeCalculatorForm
             // 
-            this.AutoScaleDimensions = new System.Drawing.SizeF(13F, 25F);
+            this.AutoScaleDimensions = new System.Drawing.SizeF(11F, 20F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1140, 659);
             this.Controls.Add(this.groupBox3);

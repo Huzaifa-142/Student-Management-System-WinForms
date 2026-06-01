@@ -1,46 +1,34 @@
 {
   "Version": 1,
-  "WorkspaceRootPath": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\",
+  "WorkspaceRootPath": "C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|c:\\users\\user\\onedrive\\desktop\\project1-cs-412\\feecalculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:feecalculatorform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|c:\\users\\imran\\onedrive\\documents\\student management system\\student management system\\marks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:marks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\MainForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:MainForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\LoginForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:LoginForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\FeeCalculatorForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:FeeCalculatorForm.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\Marks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:Marks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:Student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\marks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\marks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
       "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:marks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
-      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:student.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:registerform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:loginform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{EC89EEE1-1367-4103-98A6-ED683CF81D47}|Project1-CS-412.csproj|solutionrelative:mainform.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
     }
   ],
   "DocumentGroupContainers": [
@@ -50,136 +38,102 @@
       "DocumentGroups": [
         {
           "DockedWidth": 200,
-          "SelectedChildIndex": 0,
+          "SelectedChildIndex": 3,
           "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 0,
-              "Title": "FeeCalculatorForm.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\FeeCalculatorForm.cs",
-              "RelativeDocumentMoniker": "FeeCalculatorForm.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\FeeCalculatorForm.cs [Design]",
-              "RelativeToolTip": "FeeCalculatorForm.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T13:08:07.534Z",
-              "IsPinned": true,
-              "EditorCaption": " [Design]"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 1,
-              "Title": "MainForm.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\MainForm.cs",
-              "RelativeDocumentMoniker": "MainForm.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\MainForm.cs",
-              "RelativeToolTip": "MainForm.cs",
-              "ViewState": "AgIAAC8AAAAAAAAAAIA+wDYAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-02T20:19:10.992Z",
-              "IsPinned": true
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 2,
-              "Title": "MainForm.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\MainForm.cs",
-              "RelativeDocumentMoniker": "MainForm.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\project-1-CS-412\\Project1-CS-412\\MainForm.cs [Design]",
-              "RelativeToolTip": "..\\project-1-CS-412\\Project1-CS-412\\MainForm.cs [Design]",
+              "Title": "RegisterForm.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "RegisterForm.cs",
+              "ToolTip": "C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\RegisterForm.cs",
+              "RelativeToolTip": "RegisterForm.cs",
+              "ViewState": "AgIAADUAAAAAAAAAAAAUwEAAAAA4AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-02T19:01:46.056Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "LoginForm.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\LoginForm.cs",
-              "RelativeDocumentMoniker": "LoginForm.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\LoginForm.cs",
-              "RelativeToolTip": "LoginForm.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADEAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-02T17:49:39.346Z",
-              "IsPinned": true
+              "WhenOpened": "2026-05-30T18:40:29.385Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 4,
-              "Title": "LoginForm.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\LoginForm.cs",
+              "Title": "LoginForm.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\LoginForm.cs",
               "RelativeDocumentMoniker": "LoginForm.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\project-1-CS-412\\Project1-CS-412\\LoginForm.cs [Design]",
-              "RelativeToolTip": "..\\project-1-CS-412\\Project1-CS-412\\LoginForm.cs [Design]",
+              "ToolTip": "C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\LoginForm.cs",
+              "RelativeToolTip": "LoginForm.cs",
+              "ViewState": "AgIAAEMAAAAAAAAAAAAAwEoAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-02T17:45:22.481Z",
-              "IsPinned": true
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
-            },
-            {
-              "$type": "Bookmark",
-              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
+              "WhenOpened": "2026-05-30T18:16:53.318Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "FeeCalculatorForm.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\FeeCalculatorForm.cs",
-              "RelativeDocumentMoniker": "FeeCalculatorForm.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\FeeCalculatorForm.cs",
-              "RelativeToolTip": "FeeCalculatorForm.cs",
-              "ViewState": "AgIAADYAAAAAAAAAAAAQwFYAAAAYAAAAAAAAAA==",
+              "DocumentIndex": 0,
+              "Title": "Marks.cs",
+              "DocumentMoniker": "C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\Marks.cs",
+              "RelativeDocumentMoniker": "Marks.cs",
+              "ToolTip": "C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\Marks.cs",
+              "RelativeToolTip": "Marks.cs",
+              "ViewState": "AgIAAD4AAAAAAAAAAAAgwAwAAAAZAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T15:49:58.069Z"
+              "WhenOpened": "2026-05-30T18:13:07.521Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Marks.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\Marks.cs",
+              "RelativeDocumentMoniker": "Marks.cs",
+              "ToolTip": "C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\Marks.cs [Design]",
+              "RelativeToolTip": "Marks.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T18:13:05.356Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "RegisterForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\RegisterForm.cs",
+              "RelativeDocumentMoniker": "RegisterForm.cs",
+              "ToolTip": "C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\RegisterForm.cs [Design]",
+              "RelativeToolTip": "RegisterForm.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-30T20:49:44.757Z"
             },
             {
               "$type": "Document",
               "DocumentIndex": 6,
-              "Title": "Marks.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\Marks.cs",
-              "RelativeDocumentMoniker": "Marks.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\Marks.cs",
-              "RelativeToolTip": "Marks.cs",
-              "ViewState": "AgIAAFQAAAAAAAAAAAA6wGoAAAAvAAAAAAAAAA==",
+              "Title": "MainForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\MainForm.cs",
+              "RelativeDocumentMoniker": "MainForm.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\VISUAL PROGRAMMING 4TH\\Student Management System\\Student Management System\\MainForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\VISUAL PROGRAMMING 4TH\\Student Management System\\Student Management System\\MainForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T22:06:03.138Z"
+              "WhenOpened": "2026-05-30T18:13:00.636Z"
             },
             {
               "$type": "Document",
-              "DocumentIndex": 7,
-              "Title": "Student.cs",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\Student.cs",
-              "RelativeDocumentMoniker": "Student.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\Student.cs",
-              "RelativeToolTip": "Student.cs",
-              "ViewState": "AgIAABAAAAAAAAAAAAAQwB8AAAALAAAAAAAAAA==",
+              "DocumentIndex": 5,
+              "Title": "LoginForm.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Imran\\OneDrive\\Documents\\Student Management System\\Student Management System\\LoginForm.cs",
+              "RelativeDocumentMoniker": "LoginForm.cs",
+              "ToolTip": "C:\\Users\\Imran\\Downloads\\VISUAL PROGRAMMING 4TH\\Student Management System\\Student Management System\\LoginForm.cs [Design]",
+              "RelativeToolTip": "..\\..\\..\\..\\Downloads\\VISUAL PROGRAMMING 4TH\\Student Management System\\Student Management System\\LoginForm.cs [Design]",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T13:59:09.778Z"
-            },
+              "WhenOpened": "2026-05-30T18:12:54.469Z"
+            }
+          ]
+        },
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": -1,
+          "Children": [
             {
-              "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Marks.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\Marks.cs",
-              "RelativeDocumentMoniker": "Marks.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\project-1-CS-412\\Project1-CS-412\\Marks.cs [Design]",
-              "RelativeToolTip": "..\\project-1-CS-412\\Project1-CS-412\\Marks.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T14:57:41.025Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 9,
-              "Title": "Student.cs [Design]",
-              "DocumentMoniker": "C:\\Users\\User\\OneDrive\\Desktop\\Project1-CS-412\\Student.cs",
-              "RelativeDocumentMoniker": "Student.cs",
-              "ToolTip": "C:\\Users\\User\\OneDrive\\Desktop\\project-1-CS-412\\Project1-CS-412\\Student.cs [Design]",
-              "RelativeToolTip": "..\\project-1-CS-412\\Project1-CS-412\\Student.cs [Design]",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2026-05-03T13:42:50.324Z"
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c64b9c2-e352-428e-a56d-0ace190b99a6}"
             }
           ]
         }

@@ -85,6 +85,8 @@
             this.label23 = new System.Windows.Forms.Label();
             this.btncalculate = new System.Windows.Forms.Button();
             this.btnclear = new System.Windows.Forms.Button();
+            this.btnUpdate = new System.Windows.Forms.Button();
+            this.btnDelete = new System.Windows.Forms.Button();
             this.groupBox1.SuspendLayout();
             this.groupBox2.SuspendLayout();
             this.groupBox3.SuspendLayout();
@@ -100,7 +102,7 @@
             this.groupBox1.Controls.Add(this.lblclass);
             this.groupBox1.Controls.Add(this.lblname);
             this.groupBox1.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox1.ForeColor = System.Drawing.Color.Blue;
+            this.groupBox1.ForeColor = System.Drawing.Color.Crimson;
             this.groupBox1.Location = new System.Drawing.Point(15, 16);
             this.groupBox1.Margin = new System.Windows.Forms.Padding(6, 5, 6, 5);
             this.groupBox1.Name = "groupBox1";
@@ -194,6 +196,7 @@
             this.txtprogramming.Name = "txtprogramming";
             this.txtprogramming.Size = new System.Drawing.Size(176, 30);
             this.txtprogramming.TabIndex = 9;
+            this.txtprogramming.TextChanged += new System.EventHandler(this.txtprogramming_TextChanged);
             // 
             // groupBox2
             // 
@@ -222,7 +225,7 @@
             this.groupBox2.Controls.Add(this.label1);
             this.groupBox2.Controls.Add(this.txtprogramming);
             this.groupBox2.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.groupBox2.ForeColor = System.Drawing.Color.Blue;
+            this.groupBox2.ForeColor = System.Drawing.Color.Red;
             this.groupBox2.Location = new System.Drawing.Point(15, 132);
             this.groupBox2.Margin = new System.Windows.Forms.Padding(6, 5, 6, 5);
             this.groupBox2.Name = "groupBox2";
@@ -466,6 +469,7 @@
             // 
             // groupBox3
             // 
+            this.groupBox3.BackColor = System.Drawing.SystemColors.AppWorkspace;
             this.groupBox3.Controls.Add(this.lblremarks);
             this.groupBox3.Controls.Add(this.lblgrade);
             this.groupBox3.Controls.Add(this.txtobtainedmarks);
@@ -476,7 +480,7 @@
             this.groupBox3.Controls.Add(this.label12);
             this.groupBox3.Controls.Add(this.label11);
             this.groupBox3.Controls.Add(this.label10);
-            this.groupBox3.ForeColor = System.Drawing.Color.Blue;
+            this.groupBox3.ForeColor = System.Drawing.Color.Red;
             this.groupBox3.Location = new System.Drawing.Point(794, 13);
             this.groupBox3.Margin = new System.Windows.Forms.Padding(4);
             this.groupBox3.Name = "groupBox3";
@@ -489,7 +493,7 @@
             // lblremarks
             // 
             this.lblremarks.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblremarks.ForeColor = System.Drawing.Color.LimeGreen;
+            this.lblremarks.ForeColor = System.Drawing.Color.DarkRed;
             this.lblremarks.Location = new System.Drawing.Point(-5, 221);
             this.lblremarks.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblremarks.Name = "lblremarks";
@@ -501,7 +505,7 @@
             // lblgrade
             // 
             this.lblgrade.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblgrade.ForeColor = System.Drawing.Color.Blue;
+            this.lblgrade.ForeColor = System.Drawing.Color.Brown;
             this.lblgrade.Location = new System.Drawing.Point(194, 155);
             this.lblgrade.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblgrade.Name = "lblgrade";
@@ -535,7 +539,7 @@
             // lblpercentage
             // 
             this.lblpercentage.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.lblpercentage.ForeColor = System.Drawing.Color.Blue;
+            this.lblpercentage.ForeColor = System.Drawing.Color.Crimson;
             this.lblpercentage.Location = new System.Drawing.Point(194, 119);
             this.lblpercentage.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.lblpercentage.Name = "lblpercentage";
@@ -548,7 +552,7 @@
             // 
             this.label14.AutoSize = true;
             this.label14.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label14.ForeColor = System.Drawing.Color.DimGray;
+            this.label14.ForeColor = System.Drawing.Color.Black;
             this.label14.Location = new System.Drawing.Point(12, 196);
             this.label14.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label14.Name = "label14";
@@ -560,7 +564,7 @@
             // 
             this.label13.AutoSize = true;
             this.label13.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label13.ForeColor = System.Drawing.Color.DimGray;
+            this.label13.ForeColor = System.Drawing.Color.Black;
             this.label13.Location = new System.Drawing.Point(12, 155);
             this.label13.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label13.Name = "label13";
@@ -572,7 +576,7 @@
             // 
             this.label12.AutoSize = true;
             this.label12.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label12.ForeColor = System.Drawing.Color.DimGray;
+            this.label12.ForeColor = System.Drawing.Color.Black;
             this.label12.Location = new System.Drawing.Point(12, 119);
             this.label12.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label12.Name = "label12";
@@ -584,7 +588,7 @@
             // 
             this.label11.AutoSize = true;
             this.label11.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label11.ForeColor = System.Drawing.Color.DimGray;
+            this.label11.ForeColor = System.Drawing.Color.Black;
             this.label11.Location = new System.Drawing.Point(8, 81);
             this.label11.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label11.Name = "label11";
@@ -596,7 +600,7 @@
             // 
             this.label10.AutoSize = true;
             this.label10.Font = new System.Drawing.Font("Microsoft Sans Serif", 10F, System.Drawing.FontStyle.Bold, System.Drawing.GraphicsUnit.Point, ((byte)(0)));
-            this.label10.ForeColor = System.Drawing.Color.DimGray;
+            this.label10.ForeColor = System.Drawing.Color.Black;
             this.label10.Location = new System.Drawing.Point(8, 34);
             this.label10.Margin = new System.Windows.Forms.Padding(4, 0, 4, 0);
             this.label10.Name = "label10";
@@ -606,6 +610,7 @@
             // 
             // groupBox4
             // 
+            this.groupBox4.BackColor = System.Drawing.SystemColors.AppWorkspace;
             this.groupBox4.Controls.Add(this.label25);
             this.groupBox4.Controls.Add(this.label24);
             this.groupBox4.Controls.Add(this.label16);
@@ -616,12 +621,12 @@
             this.groupBox4.Controls.Add(this.label21);
             this.groupBox4.Controls.Add(this.label22);
             this.groupBox4.Controls.Add(this.label23);
-            this.groupBox4.ForeColor = System.Drawing.Color.Blue;
+            this.groupBox4.ForeColor = System.Drawing.Color.Red;
             this.groupBox4.Location = new System.Drawing.Point(794, 321);
             this.groupBox4.Margin = new System.Windows.Forms.Padding(4);
             this.groupBox4.Name = "groupBox4";
             this.groupBox4.Padding = new System.Windows.Forms.Padding(4);
-            this.groupBox4.Size = new System.Drawing.Size(241, 273);
+            this.groupBox4.Size = new System.Drawing.Size(250, 273);
             this.groupBox4.TabIndex = 12;
             this.groupBox4.TabStop = false;
             this.groupBox4.Text = "Result";
@@ -748,33 +753,59 @@
             // 
             // btncalculate
             // 
+            this.btncalculate.BackColor = System.Drawing.Color.FloralWhite;
+            this.btncalculate.ForeColor = System.Drawing.Color.Crimson;
             this.btncalculate.Image = ((System.Drawing.Image)(resources.GetObject("btncalculate.Image")));
-            this.btncalculate.Location = new System.Drawing.Point(1042, 339);
+            this.btncalculate.Location = new System.Drawing.Point(1051, 391);
             this.btncalculate.Name = "btncalculate";
-            this.btncalculate.Size = new System.Drawing.Size(213, 68);
+            this.btncalculate.Size = new System.Drawing.Size(143, 68);
             this.btncalculate.TabIndex = 13;
             this.btncalculate.Text = "Calculate";
             this.btncalculate.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.btncalculate.UseVisualStyleBackColor = true;
+            this.btncalculate.UseVisualStyleBackColor = false;
             this.btncalculate.Click += new System.EventHandler(this.btncalculate_Click);
             // 
             // btnclear
             // 
+            this.btnclear.BackColor = System.Drawing.Color.FloralWhite;
+            this.btnclear.ForeColor = System.Drawing.Color.Crimson;
             this.btnclear.Image = ((System.Drawing.Image)(resources.GetObject("btnclear.Image")));
-            this.btnclear.Location = new System.Drawing.Point(1042, 410);
+            this.btnclear.Location = new System.Drawing.Point(1051, 475);
             this.btnclear.Name = "btnclear";
-            this.btnclear.Size = new System.Drawing.Size(213, 68);
+            this.btnclear.Size = new System.Drawing.Size(143, 68);
             this.btnclear.TabIndex = 14;
             this.btnclear.Text = "Clear";
             this.btnclear.TextImageRelation = System.Windows.Forms.TextImageRelation.ImageBeforeText;
-            this.btnclear.UseVisualStyleBackColor = true;
+            this.btnclear.UseVisualStyleBackColor = false;
             this.btnclear.Click += new System.EventHandler(this.btnclear_Click);
+            // 
+            // btnUpdate
+            // 
+            this.btnUpdate.Location = new System.Drawing.Point(1051, 312);
+            this.btnUpdate.Name = "btnUpdate";
+            this.btnUpdate.Size = new System.Drawing.Size(143, 68);
+            this.btnUpdate.TabIndex = 15;
+            this.btnUpdate.Text = "Update";
+            this.btnUpdate.UseVisualStyleBackColor = true;
+            this.btnUpdate.Click += new System.EventHandler(this.btnUpdate_Click);
+            // 
+            // btnDelete
+            // 
+            this.btnDelete.Location = new System.Drawing.Point(1051, 554);
+            this.btnDelete.Name = "btnDelete";
+            this.btnDelete.Size = new System.Drawing.Size(143, 49);
+            this.btnDelete.TabIndex = 16;
+            this.btnDelete.Text = "Delete";
+            this.btnDelete.UseVisualStyleBackColor = true;
+            this.btnDelete.Click += new System.EventHandler(this.btnDelete_Click);
             // 
             // Marks
             // 
             this.AutoScaleDimensions = new System.Drawing.SizeF(13F, 25F);
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
             this.ClientSize = new System.Drawing.Size(1206, 687);
+            this.Controls.Add(this.btnDelete);
+            this.Controls.Add(this.btnUpdate);
             this.Controls.Add(this.btnclear);
             this.Controls.Add(this.btncalculate);
             this.Controls.Add(this.groupBox4);
@@ -855,5 +886,7 @@
         private System.Windows.Forms.Label label24;
         private System.Windows.Forms.Button btncalculate;
         private System.Windows.Forms.Button btnclear;
+        private System.Windows.Forms.Button btnUpdate;
+        private System.Windows.Forms.Button btnDelete;
     }
 }

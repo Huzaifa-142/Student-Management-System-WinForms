@@ -19,7 +19,7 @@ namespace Project1_CS_412
 
         private void MainForm_Load(object sender, EventArgs e)
         {
-            toolStripStatusLabelusername.Text = "Welcome, Admin";
+            toolStripStatusLabel1.Text = "Welcome, Admin";
             OpenForm(new Student());
         }
 
@@ -40,9 +40,9 @@ namespace Project1_CS_412
 
         private void timer1_Tick(object sender, EventArgs e)
         {
-            toolStripStatusLabeltime.Text = DateTime.Now.ToString("hh:mm:ss tt");
-            toolStripStatusLabeldate.Spring= true;
-            toolStripStatusLabeldate.Text = DateTime.Now.ToString("MMMM dd, yyyy");
+            toolStripStatusLabel1.Text = DateTime.Now.ToString("hh:mm:ss tt");
+            toolStripStatusLabel2.Spring= true;
+            toolStripStatusLabel3.Text = DateTime.Now.ToString("MMMM dd, yyyy");
         }
 
         private void button2_Click(object sender, EventArgs e)
@@ -84,6 +84,28 @@ namespace Project1_CS_412
         private void button7_Click(object sender, EventArgs e)
         {
             Application.Exit();
+        }
+
+        private void button5_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void panel2_Paint(object sender, PaintEventArgs e)
+        {
+
+        }
+
+        private void toolStripStatusLabelusername_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void timer1_Tick_1(object sender, EventArgs e)
+        {
+            toolStripStatusLabel1.Text = DateTime.Now.ToString("hh:mm:ss tt");
+            toolStripStatusLabel2.Spring = true;
+            toolStripStatusLabel3.Text = DateTime.Now.ToString("MMMM dd, yyyy");
         }
     }
 }

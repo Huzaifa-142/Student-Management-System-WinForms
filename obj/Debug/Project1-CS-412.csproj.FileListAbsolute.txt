@@ -12,3 +12,82 @@ C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1-CS-412.csproj.
 C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1-CS-412.csproj.CoreCompileInputs.cache
 C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1-CS-412.exe
 C:\Users\User\OneDrive\Desktop\Project1-CS-412\obj\Debug\Project1-CS-412.pdb
+C:\projects-412\Student Management System\bin\Debug\Project1-CS-412.exe.config
+C:\projects-412\Student Management System\bin\Debug\Project1-CS-412.exe
+C:\projects-412\Student Management System\bin\Debug\Project1-CS-412.pdb
+C:\projects-412\Student Management System\obj\Debug\Project1-CS-412.csproj.AssemblyReference.cache
+C:\projects-412\Student Management System\obj\Debug\Project1-CS-412.exe.config
+C:\projects-412\Student Management System\obj\Debug\Project1_CS_412.FeeCalculatorForm.resources
+C:\projects-412\Student Management System\obj\Debug\Project1_CS_412.LoginForm.resources
+C:\projects-412\Student Management System\obj\Debug\Project1_CS_412.MainForm.resources
+C:\projects-412\Student Management System\obj\Debug\Project1_CS_412.Marks.resources
+C:\projects-412\Student Management System\obj\Debug\Project1_CS_412.Properties.Resources.resources
+C:\projects-412\Student Management System\obj\Debug\Project1_CS_412.Student.resources
+C:\projects-412\Student Management System\obj\Debug\Project1-CS-412.csproj.GenerateResource.cache
+C:\projects-412\Student Management System\obj\Debug\Project1-CS-412.csproj.CoreCompileInputs.cache
+C:\projects-412\Student Management System\obj\Debug\Project1-CS-412.exe
+C:\projects-412\Student Management System\obj\Debug\Project1-CS-412.pdb
+C:\Users\Hassan\Downloads\Student Management System\bin\Debug\Project1-CS-412.exe.config
+C:\Users\Hassan\Downloads\Student Management System\bin\Debug\Project1-CS-412.exe
+C:\Users\Hassan\Downloads\Student Management System\bin\Debug\Project1-CS-412.pdb
+C:\Users\Hassan\Downloads\Student Management System\obj\Debug\Project1-CS-412.csproj.AssemblyReference.cache
+C:\Users\Hassan\Downloads\Student Management System\obj\Debug\Project1-CS-412.exe.config
+C:\Users\Hassan\Downloads\Student Management System\obj\Debug\Project1_CS_412.FeeCalculatorForm.resources
+C:\Users\Hassan\Downloads\Student Management System\obj\Debug\Project1_CS_412.LoginForm.resources
+C:\Users\Hassan\Downloads\Student Management System\obj\Debug\Project1_CS_412.MainForm.resources
+C:\Users\Hassan\Downloads\Student Management System\obj\Debug\Project1_CS_412.Marks.resources
+C:\Users\Hassan\Downloads\Student Management System\obj\Debug\Project1_CS_412.Properties.Resources.resources
+C:\Users\Hassan\Downloads\Student Management System\obj\Debug\Project1_CS_412.Student.resources
+C:\Users\Hassan\Downloads\Student Management System\obj\Debug\Project1-CS-412.csproj.GenerateResource.cache
+C:\Users\Hassan\Downloads\Student Management System\obj\Debug\Project1-CS-412.csproj.CoreCompileInputs.cache
+C:\Users\Hassan\Downloads\Student Management System\obj\Debug\Project1-CS-412.exe
+C:\Users\Hassan\Downloads\Student Management System\obj\Debug\Project1-CS-412.pdb
+C:\Users\Hassan\Downloads\Student Management System\obj\Debug\Project1_CS_412.RegisterForm.resources
+C:\Users\Hassan\Videos\Student Management System\bin\Debug\Project1-CS-412.exe.config
+C:\Users\Hassan\Videos\Student Management System\bin\Debug\Project1-CS-412.exe
+C:\Users\Hassan\Videos\Student Management System\bin\Debug\Project1-CS-412.pdb
+C:\Users\Hassan\Videos\Student Management System\obj\Debug\Project1-CS-412.csproj.AssemblyReference.cache
+C:\Users\Hassan\Videos\Student Management System\obj\Debug\Project1-CS-412.exe.config
+C:\Users\Hassan\Videos\Student Management System\obj\Debug\Project1_CS_412.FeeCalculatorForm.resources
+C:\Users\Hassan\Videos\Student Management System\obj\Debug\Project1_CS_412.RegisterForm.resources
+C:\Users\Hassan\Videos\Student Management System\obj\Debug\Project1_CS_412.LoginForm.resources
+C:\Users\Hassan\Videos\Student Management System\obj\Debug\Project1_CS_412.MainForm.resources
+C:\Users\Hassan\Videos\Student Management System\obj\Debug\Project1_CS_412.Marks.resources
+C:\Users\Hassan\Videos\Student Management System\obj\Debug\Project1_CS_412.Properties.Resources.resources
+C:\Users\Hassan\Videos\Student Management System\obj\Debug\Project1_CS_412.Student.resources
+C:\Users\Hassan\Videos\Student Management System\obj\Debug\Project1-CS-412.csproj.GenerateResource.cache
+C:\Users\Hassan\Videos\Student Management System\obj\Debug\Project1-CS-412.csproj.CoreCompileInputs.cache
+C:\Users\Hassan\Videos\Student Management System\obj\Debug\Project1-CS-412.exe
+C:\Users\Hassan\Videos\Student Management System\obj\Debug\Project1-CS-412.pdb
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\bin\Debug\Project1-CS-412.exe.config
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\bin\Debug\Project1-CS-412.exe
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\bin\Debug\Project1-CS-412.pdb
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\obj\Debug\Project1-CS-412.csproj.AssemblyReference.cache
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\obj\Debug\Project1-CS-412.exe.config
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\obj\Debug\Project1_CS_412.FeeCalculatorForm.resources
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\obj\Debug\Project1_CS_412.RegisterForm.resources
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\obj\Debug\Project1_CS_412.LoginForm.resources
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\obj\Debug\Project1_CS_412.MainForm.resources
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\obj\Debug\Project1_CS_412.Marks.resources
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\obj\Debug\Project1_CS_412.Properties.Resources.resources
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\obj\Debug\Project1_CS_412.Student.resources
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\obj\Debug\Project1-CS-412.csproj.GenerateResource.cache
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\obj\Debug\Project1-CS-412.csproj.CoreCompileInputs.cache
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\obj\Debug\Project1-CS-412.exe
+C:\Users\Imran\Downloads\VISUAL PROGRAMMING 4TH\Student Management System\Student Management System\obj\Debug\Project1-CS-412.pdb
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\obj\Debug\Project1-CS-412.csproj.AssemblyReference.cache
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\obj\Debug\Project1-CS-412.exe.config
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\obj\Debug\Project1_CS_412.FeeCalculatorForm.resources
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\obj\Debug\Project1_CS_412.RegisterForm.resources
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\obj\Debug\Project1_CS_412.LoginForm.resources
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\obj\Debug\Project1_CS_412.MainForm.resources
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\obj\Debug\Project1_CS_412.Marks.resources
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\obj\Debug\Project1_CS_412.Properties.Resources.resources
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\obj\Debug\Project1_CS_412.Student.resources
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\obj\Debug\Project1-CS-412.csproj.GenerateResource.cache
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\obj\Debug\Project1-CS-412.csproj.CoreCompileInputs.cache
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\obj\Debug\Project1-CS-412.exe
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\obj\Debug\Project1-CS-412.pdb
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\bin\Debug\Project1-CS-412.exe.config
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\bin\Debug\Project1-CS-412.exe
+C:\Users\Imran\OneDrive\Documents\Student Management System\Student Management System\bin\Debug\Project1-CS-412.pdb
