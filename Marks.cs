@@ -9,8 +9,9 @@ namespace Project1_CS_412
     public partial class Marks : Form
     {
         private TextBox[] scores, totals, percentages;
-        private decimal[] marks = new decimal[5];
-        private decimal obtained, total, percentage;
+        private int[] marks = new int[5];
+        private int obtained, total;
+        private decimal percentage;
 
         public Marks()
         {
@@ -21,6 +22,7 @@ namespace Project1_CS_412
             Theme.Group(groupBox3, "Result", 666, 120, 314, 220);
             Theme.Group(groupBox4, "Grading scale", 666, 354, 314, 180);
             Theme.LabelStyle(lblname, "Student name", 20, 32, 112);
+            txtname.MaxLength = 50;
             Theme.Field(txtname, 140, 34, 245);
             Theme.LabelStyle(lblclass, "Class", 413, 32, 65);
             Theme.Field(comboBox1, 478, 34, 155);
@@ -109,19 +111,19 @@ namespace Project1_CS_412
             ClearResult();
             if (!HasStudent()) return false;
             total = obtained = 0;
-            decimal[] maximum = new decimal[5];
+            int[] maximum = new int[5];
             for (int i = 0; i < 5; i++)
             {
-                if (!decimal.TryParse(totals[i].Text, out maximum[i]) ||
+                if (!int.TryParse(totals[i].Text, out maximum[i]) ||
                     maximum[i] <= 0 || maximum[i] > 1000000)
                 {
-                    MessageBox.Show("Each subject total must be greater than 0 and at most 1,000,000.");
+                    MessageBox.Show("Enter a whole number from 1 to 1,000,000 for each subject total.");
                     totals[i].Focus();
                     return false;
                 }
-                if (!decimal.TryParse(scores[i].Text, out marks[i]) || marks[i] < 0 || marks[i] > maximum[i])
+                if (!int.TryParse(scores[i].Text, out marks[i]) || marks[i] < 0 || marks[i] > maximum[i])
                 {
-                    MessageBox.Show("Enter marks between 0 and the subject total.");
+                    MessageBox.Show("Enter whole marks between 0 and the subject total.");
                     scores[i].Focus();
                     return false;
                 }
@@ -130,9 +132,9 @@ namespace Project1_CS_412
             }
 
             for (int i = 0; i < 5; i++)
-                percentages[i].Text = (marks[i] * 100 / maximum[i]).ToString("F2") + "%";
+                percentages[i].Text = (marks[i] * 100m / maximum[i]).ToString("F2") + "%";
 
-            percentage = obtained * 100 / total;
+            percentage = obtained * 100m / total;
             txtobtainedmarks.Text = obtained.ToString("0.##");
             txttotalmarks.Text = total.ToString("0.##");
             lblpercentage.Text = percentage.ToString("F2") + "%";
@@ -162,7 +164,7 @@ namespace Project1_CS_412
             cmd.Parameters.AddWithValue("@pak", marks[4]);
             cmd.Parameters.AddWithValue("@obtained", obtained);
             cmd.Parameters.AddWithValue("@total", total);
-            cmd.Parameters.AddWithValue("@percent", percentage);
+            cmd.Parameters.AddWithValue("@percent", (double)percentage);
             cmd.Parameters.AddWithValue("@grade", lblgrade.Text);
             cmd.Parameters.AddWithValue("@remarks", lblremarks.Text);
         }
@@ -173,16 +175,16 @@ namespace Project1_CS_412
             const string filter = " WHERE StudentName=@name AND [Class]=@class AND Semester=@semester";
             string sql;
             if (action == "Save")
-                sql = @"INSERT INTO StudentResults (StudentName, [Class], Semester, Programming,
+                sql = @"INSERT INTO dbo.StudentResults (StudentName, [Class], Semester, Programming,
                     Mathematics, DatabaseSub, English, PakistanStudies, ObtainedMarks, TotalMarks,
                     Percentage, Grade, Remarks) VALUES (@name,@class,@semester,@pro,@math,@db,
                     @eng,@pak,@obtained,@total,@percent,@grade,@remarks)";
             else if (action == "Update")
-                sql = @"UPDATE StudentResults SET Programming=@pro, Mathematics=@math,
+                sql = @"UPDATE dbo.StudentResults SET Programming=@pro, Mathematics=@math,
                     DatabaseSub=@db, English=@eng, PakistanStudies=@pak, ObtainedMarks=@obtained,
                     TotalMarks=@total, Percentage=@percent, Grade=@grade, Remarks=@remarks" + filter;
             else if (action == "Delete")
-                sql = "DELETE FROM StudentResults" + filter;
+                sql = "DELETE FROM dbo.StudentResults" + filter;
             else return;
 
             try
@@ -191,7 +193,7 @@ namespace Project1_CS_412
                 {
                     con.Open();
                     using (SqlTransaction transaction = con.BeginTransaction(IsolationLevel.Serializable))
-                    using (SqlCommand check = new SqlCommand("SELECT COUNT(*) FROM StudentResults" + filter, con, transaction))
+                    using (SqlCommand check = new SqlCommand("SELECT COUNT(*) FROM dbo.StudentResults" + filter, con, transaction))
                     using (SqlCommand cmd = new SqlCommand(sql, con, transaction))
                     {
                         AddStudent(check);

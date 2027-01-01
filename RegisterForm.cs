@@ -28,6 +28,8 @@ namespace Project1_CS_412
                 Theme.Field(fields[i], 165, y, 305);
                 fields[i].TabIndex = i;
             }
+            txtName.MaxLength = txtMail.MaxLength = txtPass.MaxLength = 50;
+            txtUsername.MaxLength = 20;
             txtPass.UseSystemPasswordChar = true;
             cmbGender.DropDownStyle = ComboBoxStyle.DropDownList;
             Theme.Output(txtID);
@@ -47,15 +49,15 @@ namespace Project1_CS_412
                 return;
             }
 
-            string sql = @"INSERT INTO Users(fullname, username, gender, email, pass)
-                           VALUES(@fullname, @username, @gender, @email, @pass)";
+            string sql = @"INSERT INTO dbo.Users([Name], username, gender, email, pass)
+                           VALUES(@name, @username, @gender, @email, @pass)";
             try
             {
                 using (SqlConnection con = new SqlConnection(Program.ConnectionString))
                 using (SqlCommand cmd = new SqlCommand(sql, con))
                 {
                     con.Open();
-                    using (SqlCommand check = new SqlCommand("SELECT COUNT(*) FROM Users WHERE username=@user", con))
+                    using (SqlCommand check = new SqlCommand("SELECT COUNT(*) FROM dbo.Users WHERE username=@user", con))
                     {
                         check.Parameters.AddWithValue("@user", txtUsername.Text.Trim());
                         if ((int)check.ExecuteScalar() > 0)
@@ -64,7 +66,7 @@ namespace Project1_CS_412
                             return;
                         }
                     }
-                    cmd.Parameters.AddWithValue("@fullname", txtName.Text.Trim());
+                    cmd.Parameters.AddWithValue("@name", txtName.Text.Trim());
                     cmd.Parameters.AddWithValue("@username", txtUsername.Text.Trim());
                     cmd.Parameters.AddWithValue("@gender", cmbGender.Text);
                     cmd.Parameters.AddWithValue("@email", txtMail.Text.Trim());
@@ -88,7 +90,7 @@ namespace Project1_CS_412
             try
             {
                 using (SqlConnection con = new SqlConnection(Program.ConnectionString))
-                using (SqlCommand cmd = new SqlCommand("SELECT ID FROM Users WHERE username=@user", con))
+                using (SqlCommand cmd = new SqlCommand("SELECT id FROM dbo.Users WHERE username=@user", con))
                 {
                     cmd.Parameters.AddWithValue("@user", txtUsername.Text.Trim());
                     con.Open();

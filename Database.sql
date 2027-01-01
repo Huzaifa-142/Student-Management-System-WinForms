@@ -25,12 +25,12 @@ IF OBJECT_ID(N'dbo.Users', N'U') IS NULL
 BEGIN
     CREATE TABLE dbo.Users
     (
-        ID       INT IDENTITY(1,1) PRIMARY KEY,
-        fullname NVARCHAR(150) NOT NULL,
-        username NVARCHAR(100) NOT NULL UNIQUE,
-        gender   NVARCHAR(25)  NOT NULL,
-        email    NVARCHAR(254) NOT NULL,
-        pass     NVARCHAR(255) NOT NULL
+        id       INT IDENTITY(1,1) PRIMARY KEY,
+        [Name]   VARCHAR(50) NOT NULL,
+        username VARCHAR(20) NOT NULL UNIQUE,
+        gender   VARCHAR(20)   NOT NULL,
+        email    VARCHAR(50) NOT NULL,
+        pass     VARCHAR(50) NOT NULL
     );
 END;
 
@@ -38,21 +38,45 @@ IF OBJECT_ID(N'dbo.StudentResults', N'U') IS NULL
 BEGIN
     CREATE TABLE dbo.StudentResults
     (
-        ResultID        INT IDENTITY(1,1) PRIMARY KEY,
-        StudentName     NVARCHAR(150) NOT NULL,
-        [Class]         NVARCHAR(30)  NOT NULL,
-        Semester        INT           NOT NULL,
-        Programming     DECIMAL(12,4) NOT NULL,
-        Mathematics     DECIMAL(12,4) NOT NULL,
-        DatabaseSub     DECIMAL(12,4) NOT NULL,
-        English         DECIMAL(12,4) NOT NULL,
-        PakistanStudies DECIMAL(12,4) NOT NULL,
-        ObtainedMarks   DECIMAL(12,4) NOT NULL,
-        TotalMarks      DECIMAL(12,4) NOT NULL,
-        Percentage      DECIMAL(9,6)  NOT NULL,
-        Grade           NVARCHAR(5)   NOT NULL,
-        Remarks         NVARCHAR(25)  NOT NULL,
+        Id              INT IDENTITY(1,1) PRIMARY KEY,
+        StudentName     VARCHAR(50)  NOT NULL,
+        [Class]         VARCHAR(20)   NOT NULL,
+        Semester        VARCHAR(20)   NOT NULL,
+        Programming     INT           NOT NULL,
+        Mathematics     INT           NOT NULL,
+        DatabaseSub     INT           NOT NULL,
+        English         INT           NOT NULL,
+        PakistanStudies INT           NOT NULL,
+        ObtainedMarks   INT           NOT NULL,
+        TotalMarks      INT           NOT NULL,
+        Percentage      FLOAT         NOT NULL,
+        Grade           VARCHAR(5)    NOT NULL,
+        Remarks         VARCHAR(50)   NOT NULL,
         UNIQUE (StudentName, [Class], Semester)
+    );
+END;
+
+IF OBJECT_ID(N'dbo.StudentFees', N'U') IS NULL
+BEGIN
+    CREATE TABLE dbo.StudentFees
+    (
+        FeeID              INT IDENTITY(1,1) PRIMARY KEY,
+        StudentName        VARCHAR(100) NOT NULL,
+        Degree             VARCHAR(50) NOT NULL,
+        Semester           VARCHAR(50) NOT NULL,
+        FeeDate            DATE NOT NULL,
+        TuitionFee         DECIMAL(10,2) NOT NULL,
+        LabFee             DECIMAL(10,2) NOT NULL,
+        TotalAfterDiscount DECIMAL(10,2) NOT NULL,
+        TransportFee       DECIMAL(10,2) NOT NULL,
+        OtherCharges       DECIMAL(10,2) NOT NULL,
+        SubTotal           DECIMAL(10,2) NOT NULL,
+        DiscountPercent    DECIMAL(5,2) NOT NULL,
+        DiscountAmount     DECIMAL(10,2) NOT NULL,
+        TaxPercent         DECIMAL(5,2) NOT NULL,
+        TaxAmount          DECIMAL(10,2) NOT NULL,
+        GrandTotal         DECIMAL(10,2) NOT NULL,
+        LibraryFee         FLOAT NULL
     );
 END;
 GO
@@ -61,11 +85,16 @@ GO
 IF DB_NAME() = N'STUDENTMANAGEMENTSYSTEM'
 BEGIN
     SELECT @@SERVERNAME AS ServerName, DB_NAME() AS DatabaseName;
-    SELECT TOP (0) ID, fullname, username, gender, email, pass
+    SELECT TOP (0) id, [Name], username, gender, email, pass
     FROM dbo.Users;
 
-    SELECT TOP (0) StudentName, [Class], Semester, Programming, Mathematics,
+    SELECT TOP (0) Id, StudentName, [Class], Semester, Programming, Mathematics,
         DatabaseSub, English, PakistanStudies, ObtainedMarks, TotalMarks,
         Percentage, Grade, Remarks
     FROM dbo.StudentResults;
+
+    SELECT TOP (0) FeeID, StudentName, Degree, Semester, FeeDate, TuitionFee,
+        LabFee, TotalAfterDiscount, TransportFee, OtherCharges, SubTotal,
+        DiscountPercent, DiscountAmount, TaxPercent, TaxAmount, GrandTotal, LibraryFee
+    FROM dbo.StudentFees;
 END;

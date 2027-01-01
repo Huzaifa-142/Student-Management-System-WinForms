@@ -21,6 +21,8 @@ namespace Project1_CS_412
         public static void DatabaseError(SqlException ex)
         {
             string message = "Check that SQL Server (SQLEXPRESS) is running and that you can open STUDENTMANAGEMENTSYSTEM.";
+            if (ex.Number == 515)
+                message = "A required value is missing. Check that the table ID is generated automatically.";
             if (ex.Number == 207 || ex.Number == 208)
                 message = "A table or column is missing. Check the database structure in SQL Server.";
             if (ex.Number == 2601 || ex.Number == 2627)

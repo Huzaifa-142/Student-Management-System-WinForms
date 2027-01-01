@@ -25,7 +25,8 @@ namespace Project1_CS_412
             Theme.LabelStyle(lbl_name, "Username", 42, 105, 360);
             Theme.LabelStyle(lblpassword, "Password", 42, 183, 360);
             txtname.Multiline = txtpassword.Multiline = false;
-            txtpassword.MaxLength = 32767;
+            txtname.MaxLength = 20;
+            txtpassword.MaxLength = 50;
             Theme.Field(txtname, 42, 138, 366);
             Theme.Field(txtpassword, 42, 216, 366);
             txtname.TabIndex = 0;
@@ -52,10 +53,13 @@ namespace Project1_CS_412
         private void TestConnection(object sender, EventArgs e)
         {
             // Check the columns used by each screen without reading any rows.
-            string sql = @"SELECT TOP 0 fullname, username, gender, email, pass, ID FROM Users;
-                           SELECT TOP 0 StudentName, Class, Semester, Programming, Mathematics,
+            string sql = @"SELECT TOP 0 [Name], username, gender, email, pass, id FROM dbo.Users;
+                           SELECT TOP 0 Id, StudentName, [Class], Semester, Programming, Mathematics,
                            DatabaseSub, English, PakistanStudies, ObtainedMarks, TotalMarks,
-                           Percentage, Grade, Remarks FROM StudentResults;";
+                           Percentage, Grade, Remarks FROM dbo.StudentResults;
+                           SELECT TOP 0 FeeID, StudentName, Degree, Semester, FeeDate, TuitionFee,
+                           LabFee, TotalAfterDiscount, TransportFee, OtherCharges, SubTotal,
+                           DiscountPercent, DiscountAmount, TaxPercent, TaxAmount, GrandTotal, LibraryFee FROM dbo.StudentFees;";
             try
             {
                 using (SqlConnection con = new SqlConnection(Program.ConnectionString))
@@ -63,8 +67,17 @@ namespace Project1_CS_412
                 {
                     con.Open();
                     cmd.ExecuteNonQuery();
-                    MessageBox.Show("Connected to " + con.DataSource + "\nDatabase: " + con.Database +
-                        "\nUsers and StudentResults columns found.", "Connection successful");
+                    string message = "Connected to " + con.DataSource + "\nDatabase: " + con.Database +
+                        "\nUsers, StudentResults and StudentFees columns found.";
+
+                    // Registration and result inserts rely on SQL Server to supply the key.
+                    cmd.CommandText = @"SELECT COUNT(*) FROM sys.columns
+                        WHERE ((object_id = OBJECT_ID('dbo.Users') AND name = 'id')
+                            OR (object_id = OBJECT_ID('dbo.StudentResults') AND name = 'Id'))
+                        AND (is_identity = 1 OR default_object_id <> 0)";
+                    if ((int)cmd.ExecuteScalar() != 2)
+                        message += "\nCheck ID settings before saving. Users.id and StudentResults.Id need automatic values.";
+                    MessageBox.Show(message, "Connection check");
                 }
             }
             catch (SqlException ex) { Program.DatabaseError(ex); }
@@ -78,7 +91,7 @@ namespace Project1_CS_412
                 return;
             }
 
-            string sql = "SELECT COUNT(*) FROM Users WHERE username=@user AND pass=@pass";
+            string sql = "SELECT COUNT(*) FROM dbo.Users WHERE username=@user AND pass=@pass";
             try
             {
                 using (SqlConnection con = new SqlConnection(Program.ConnectionString))
