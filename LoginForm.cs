@@ -1,102 +1,131 @@
-﻿using System;
-using System.Collections.Generic;
-using System.ComponentModel;
-using System.Data;
+using System;
 using System.Data.SqlClient;
 using System.Drawing;
-using System.Linq;
-using System.Text;
-using System.Threading.Tasks;
 using System.Windows.Forms;
 
 namespace Project1_CS_412
 {
-
     public partial class LoginForm : Form
     {
         public LoginForm()
         {
             InitializeComponent();
+            Theme.Setup(this, "Student Management | Sign in", 450, 485);
+            FormBorderStyle = FormBorderStyle.FixedSingle;
+            MaximizeBox = false;
+            pictureBox1.Hide();
+            pictureBox2.Hide();
+            Theme.LabelStyle(label1, "Student Management", 0, 0, 450);
+            label1.Height = 82;
+            label1.TextAlign = ContentAlignment.MiddleCenter;
+            label1.Font = Theme.Title;
+            label1.BackColor = Theme.Navy;
+            label1.ForeColor = Color.White;
+
+            Theme.LabelStyle(lbl_name, "Username", 42, 105, 360);
+            Theme.LabelStyle(lblpassword, "Password", 42, 183, 360);
+            txtname.Multiline = txtpassword.Multiline = false;
+            txtpassword.MaxLength = 32767;
+            Theme.Field(txtname, 42, 138, 366);
+            Theme.Field(txtpassword, 42, 216, 366);
+            txtname.TabIndex = 0;
+            txtpassword.TabIndex = 1;
+            checkBox1.Text = "Show password";
+            checkBox1.Font = Theme.Body;
+            checkBox1.Location = new Point(42, 258);
+            checkBox1.TabIndex = 2;
+            Theme.ButtonStyle(btnlogin, "Sign in", 42, 305, 232, Theme.Teal);
+            Theme.ButtonStyle(btncancel, "Exit", 286, 305, 122, Theme.Navy);
+            btnlogin.TabIndex = 3;
+            AcceptButton = btnlogin;
+            linkLabel1.Text = "Create an account";
+            linkLabel1.Font = Theme.Body;
+            linkLabel1.LinkColor = Theme.Teal;
+            linkLabel1.Location = new Point(40, 365);
+
+            Button test = new Button();
+            Theme.ButtonStyle(test, "Test connection", 42, 415, 366, Theme.Navy);
+            test.Click += TestConnection;
+            Controls.Add(test);
         }
 
-        private void Form1_Load(object sender, EventArgs e)
+        private void TestConnection(object sender, EventArgs e)
         {
-
+            // Check the columns used by each screen without reading any rows.
+            string sql = @"SELECT TOP 0 fullname, username, gender, email, pass, ID FROM Users;
+                           SELECT TOP 0 StudentName, Class, Semester, Programming, Mathematics,
+                           DatabaseSub, English, PakistanStudies, ObtainedMarks, TotalMarks,
+                           Percentage, Grade, Remarks FROM StudentResults;";
+            try
+            {
+                using (SqlConnection con = new SqlConnection(Program.ConnectionString))
+                using (SqlCommand cmd = new SqlCommand(sql, con))
+                {
+                    con.Open();
+                    cmd.ExecuteNonQuery();
+                    MessageBox.Show("Connected to " + con.DataSource + "\nDatabase: " + con.Database +
+                        "\nUsers and StudentResults columns found.", "Connection successful");
+                }
+            }
+            catch (SqlException ex) { Program.DatabaseError(ex); }
         }
 
-        private void label1_Click(object sender, EventArgs e)
+        private void btnlogin_Click(object sender, EventArgs e)
         {
+            if (string.IsNullOrWhiteSpace(txtname.Text) || string.IsNullOrWhiteSpace(txtpassword.Text))
+            {
+                MessageBox.Show("Enter your username and password.");
+                return;
+            }
 
-        }
+            string sql = "SELECT COUNT(*) FROM Users WHERE username=@user AND pass=@pass";
+            try
+            {
+                using (SqlConnection con = new SqlConnection(Program.ConnectionString))
+                using (SqlCommand cmd = new SqlCommand(sql, con))
+                {
+                    cmd.Parameters.AddWithValue("@user", txtname.Text.Trim());
+                    cmd.Parameters.AddWithValue("@pass", txtpassword.Text);
+                    con.Open();
+                    if ((int)cmd.ExecuteScalar() == 0)
+                    {
+                        MessageBox.Show("Incorrect username or password.");
+                        return;
+                    }
+                }
+            }
+            catch (SqlException ex)
+            {
+                Program.DatabaseError(ex);
+                return;
+            }
 
-        private void textBox1_TextChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void bindingSource1_CurrentChanged(object sender, EventArgs e)
-        {
-
-        }
-
-        private void btncancel_Click(object sender, EventArgs e)
-        {
-            Application.Exit();
-        }
-
-        private void checkBox1_CheckedChanged(object sender, EventArgs e)
-        {
-            if (checkBox1.Checked)
-                txtpassword.PasswordChar = '\0';
-            else
-                txtpassword.PasswordChar = '*';
-        }
-
-        private void lbl_name_Click(object sender, EventArgs e)
-        {
-
-        }
-
-        private void lblpassword_Click(object sender, EventArgs e)
-        {
-
+            txtpassword.Clear();
+            checkBox1.Checked = false;
+            Hide();
+            using (MainForm dashboard = new MainForm())
+                dashboard.ShowDialog();
+            Show();
+            txtpassword.Focus();
         }
 
         private void linkLabel1_LinkClicked(object sender, LinkLabelLinkClickedEventArgs e)
         {
-            RegisterForm frm = new RegisterForm();
-            frm.Show();
-            this.Hide();
+            using (RegisterForm registration = new RegisterForm())
+                registration.ShowDialog(this);
+            txtname.Focus();
         }
 
-
-        private void btnlogin_Click(object sender, EventArgs e)
+        private void checkBox1_CheckedChanged(object sender, EventArgs e)
         {
-            using (SqlConnection con = new SqlConnection("Data Source = Huzaifa\\SQLEXPRESS; Initial Catalog = STUDENTMANAGEMENTSYSTEM; Integrated Security = True"))
-            {
-                con.Open();
-                MessageBox.Show("Connected");
-
-                string sql = "SELECT COUNT(*) FROM Users WHERE username=@user AND pass=@pass";
-                using (SqlCommand cmd = new SqlCommand(sql, con))
-                {
-                    cmd.Parameters.AddWithValue("@user", txtname.Text);
-                    cmd.Parameters.AddWithValue("@pass", txtpassword.Text);
-
-                    int count = (int)cmd.ExecuteScalar();
-
-                    if (count > 0)
-                    {
-                        MainForm fm = new MainForm();
-                        fm.Show();
-                        this.Hide();
-                    }
-                    else
-                    {
-                        MessageBox.Show("Wrong Username or Password");
-                    }
-                }
-            }
+            txtpassword.PasswordChar = checkBox1.Checked ? '\0' : '*';
         }
+
+        private void btncancel_Click(object sender, EventArgs e) { Close(); }
+        private void Form1_Load(object sender, EventArgs e) { ActiveControl = txtname; }
+        private void label1_Click(object sender, EventArgs e) { }
+        private void lbl_name_Click(object sender, EventArgs e) { txtname.Focus(); }
+        private void lblpassword_Click(object sender, EventArgs e) { txtpassword.Focus(); }
+        private void textBox1_TextChanged(object sender, EventArgs e) { }
     }
 }
