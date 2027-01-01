@@ -41,21 +41,21 @@ namespace Project1_CS_412
             Double.TryParse(txttransport.Text, out transport);
             Double.TryParse(txtother.Text, out other);
             double subtotal = tuition + lab + library + transport + other;
-            txtsubtotal.Text = subtotal.ToString(); 
+            txtsubtotal.Text = subtotal.ToString("F2"); 
 
             Double.TryParse(txtdiscount.Text, out discount);
             double discountamount = (subtotal * discount) / 100;
-            txtdiscountamount.Text = discountamount.ToString();
+            txtdiscountamount.Text = discountamount.ToString("F2");
 
             double afterdiscount = subtotal - discountamount;
-            txttotalafterdiscount.Text = afterdiscount.ToString();
+            txttotalafterdiscount.Text = afterdiscount.ToString("F2");
 
             Double.TryParse(txttax.Text, out tax);
             double taxamount = (afterdiscount * tax) / 100;
-            txttaxamount.Text = taxamount.ToString();
+            txttaxamount.Text = taxamount.ToString("F2");
 
             double grandtotal = afterdiscount + taxamount;
-            txtgrandtotal.Text = grandtotal.ToString();
+            txtgrandtotal.Text = grandtotal.ToString("F2");
         }
 
         private void button2_Click(object sender, EventArgs e)
